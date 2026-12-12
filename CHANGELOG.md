@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.1](https://github.com/Talentease-com/lightlives-website/compare/v1.8.0...v1.8.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** upgrade next to 15.4.11 to patch React Server Components RCE ([6b8cb79](https://github.com/Talentease-com/lightlives-website/commit/6b8cb793bfc34a7008b44f7c6f96591f39bfc316))
+
 ## [1.8.0](https://github.com/Talentease-com/lightlives-website/compare/v1.7.2...v1.8.0) (2026-12-12)
 
 
