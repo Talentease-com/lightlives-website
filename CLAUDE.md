@@ -31,6 +31,9 @@ pnpm start
 # Linting
 pnpm lint
 
+# Unit tests (Vitest)
+pnpm test
+
 # Payload CMS type generation (CRITICAL: run after any CMS schema changes)
 pnpm generate:types
 
