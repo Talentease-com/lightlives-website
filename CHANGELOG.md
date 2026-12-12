@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/Talentease-com/lightlives-website/compare/v1.7.2...v1.8.0) (2026-12-12)
+
+
+### Features
+
+* **csr:** split partner logos into two smaller, opposing carousels ([ff95595](https://github.com/Talentease-com/lightlives-website/commit/ff95595348791f3b0f882bab1127b5cfd359a52a))
+
 ## [1.7.2](https://github.com/Talentease-com/lightlives-website/compare/v1.7.1...v1.7.2) (2026-10-09)
 
 
